@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T19:01:22 MSK" name="Surefire suite" finished-at="2026-02-03T19:02:09 MSK" duration-ms="46718">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T19:01:22 MSK" name="Surefire test" finished-at="2026-02-03T19:02:09 MSK" duration-ms="46718">
+      <class name="tests.RegistrationNegativeTest">
+        <test-method is-config="true" signature="globalSetup()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:22 MSK" name="globalSetup" finished-at="2026-02-03T19:01:22 MSK" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- globalSetup -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:22 MSK" name="addAllureListener" finished-at="2026-02-03T19:01:22 MSK" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="emailWithSpacesShouldShowError()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:22 MSK" name="emailWithSpacesShouldShowError" description="Email с пробелами" finished-at="2026-02-03T19:01:29 MSK" duration-ms="7097" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emailWithSpacesShouldShowError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:29 MSK" name="tearDown" finished-at="2026-02-03T19:01:30 MSK" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:30 MSK" name="addAllureListener" finished-at="2026-02-03T19:01:30 MSK" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="emptyFormShouldShowRequiredErrors()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:30 MSK" name="emptyFormShouldShowRequiredErrors" description="Пустая форма - required поля" finished-at="2026-02-03T19:01:37 MSK" duration-ms="7087" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFormShouldShowRequiredErrors -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:37 MSK" name="tearDown" finished-at="2026-02-03T19:01:37 MSK" duration-ms="223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:37 MSK" name="addAllureListener" finished-at="2026-02-03T19:01:37 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="emptyNameFieldsShouldShowErrors()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:37 MSK" name="emptyNameFieldsShouldShowErrors" description="Пустые имена" finished-at="2026-02-03T19:01:44 MSK" duration-ms="6846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyNameFieldsShouldShowErrors -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:44 MSK" name="tearDown" finished-at="2026-02-03T19:01:44 MSK" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:44 MSK" name="addAllureListener" finished-at="2026-02-03T19:01:44 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="invalidEmailShouldShowFormatError()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:44 MSK" name="invalidEmailShouldShowFormatError" description="Невалидный email" finished-at="2026-02-03T19:01:50 MSK" duration-ms="5456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidEmailShouldShowFormatError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:50 MSK" name="tearDown" finished-at="2026-02-03T19:01:50 MSK" duration-ms="179" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:50 MSK" name="addAllureListener" finished-at="2026-02-03T19:01:50 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="mismatchedPasswordsShouldShowError()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:50 MSK" name="mismatchedPasswordsShouldShowError" description="Несовпадающие пароли" finished-at="2026-02-03T19:01:55 MSK" duration-ms="5719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mismatchedPasswordsShouldShowError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:55 MSK" name="tearDown" finished-at="2026-02-03T19:01:57 MSK" duration-ms="1740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:57 MSK" name="addAllureListener" finished-at="2026-02-03T19:01:57 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="shortPasswordShouldShowPolicyError()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:01:57 MSK" name="shortPasswordShouldShowPolicyError" description="Короткий пароль" finished-at="2026-02-03T19:02:03 MSK" duration-ms="5643" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shortPasswordShouldShowPolicyError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:02:03 MSK" name="tearDown" finished-at="2026-02-03T19:02:03 MSK" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="addAllureListener()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:02:03 MSK" name="addAllureListener" finished-at="2026-02-03T19:02:03 MSK" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAllureListener -->
+        <test-method signature="veryLongNameShouldShowValidation()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:02:03 MSK" name="veryLongNameShouldShowValidation" description="Длинное имя" finished-at="2026-02-03T19:02:08 MSK" duration-ms="5348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- veryLongNameShouldShowValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegistrationNegativeTest@43b0ade]" started-at="2026-02-03T19:02:08 MSK" name="tearDown" finished-at="2026-02-03T19:02:09 MSK" duration-ms="170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RegistrationNegativeTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

@@ -1,0 +1,5 @@
+base\BaseTest.class
+tests\RegistrationNegativeTest.class
+base\AllureAttachments.class
+pages\LoginPage.class
+pages\RegistrationPage.class
